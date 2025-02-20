@@ -1,0 +1,2 @@
+(("undefined"!=typeof globalThis?globalThis:self)["makoChunk_@ant-design/charts-site"]=("undefined"!=typeof globalThis?globalThis:self)["makoChunk_@ant-design/charts-site"]||[]).push([["bd2075d5"],{bd2075d5:function(e,r,d){"use strict";var a,t;a=d("36fe773d"),t=d("c6d4b565"),r.version=a.version,r.renderToString=a.renderToString,r.renderToStaticMarkup=a.renderToStaticMarkup,r.renderToNodeStream=a.renderToNodeStream,r.renderToStaticNodeStream=a.renderToStaticNodeStream,r.renderToReadableStream=t.renderToReadableStream;}}]);
+//# sourceMappingURL=bd2075d5-async.5c9399a4.js.map
