@@ -1,0 +1,15 @@
+{
+  "title": {
+    "zh": "数据建模助手",
+    "en": "Data Modeling Assistant"
+  },
+  "demos": [
+    {
+      "filename": "prototype.js",
+      "title": {
+        "zh": "Prep智能数据建模助手（原型）",
+        "en": "Prep Smart Data Modeling Assistant (Prototype)"
+      }
+    }
+  ]
+}
