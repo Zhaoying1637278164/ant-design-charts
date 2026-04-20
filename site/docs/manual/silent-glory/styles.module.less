@@ -1,0 +1,368 @@
+@bg: #0f1115;
+@surface: #1b1f27;
+@surface2: #2b313c;
+@text: #e7e1d8;
+@muted: fade(@text, 72%);
+@accent: #7a1f24;
+@gold: #a38b63;
+
+.page {
+  background:
+    radial-gradient(circle at 80% -20%, fade(@accent, 28%), transparent 45%),
+    radial-gradient(circle at 15% -10%, fade(@surface2, 55%), transparent 42%),
+    @bg;
+  color: @text;
+  margin: -24px -24px -48px;
+  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+}
+
+.section {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 88px 24px;
+}
+
+.eyebrow {
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: fade(@text, 55%);
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.hero {
+  min-height: 86vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(130deg, fade(@bg, 16%), fade(@bg, 84%)),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0,
+      transparent 32px,
+      fade(@text, 3%) 33px,
+      transparent 34px
+    );
+  pointer-events: none;
+}
+
+.heroInner {
+  position: relative;
+  max-width: 760px;
+  animation: rise 900ms ease-out both;
+}
+
+.heroTitle {
+  font-size: clamp(38px, 6vw, 86px);
+  line-height: 1.1;
+  margin: 0;
+  font-weight: 650;
+}
+
+.heroSubtitle {
+  font-size: clamp(18px, 2.2vw, 28px);
+  color: fade(@text, 90%);
+  margin-top: 12px;
+  margin-bottom: 36px;
+  font-weight: 400;
+}
+
+.heroLead p {
+  margin: 0 0 10px;
+  color: @muted;
+  font-size: clamp(15px, 2vw, 19px);
+  line-height: 1.9;
+}
+
+.guide {
+  margin-top: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: fade(@text, 70%);
+  font-size: 13px;
+}
+
+.guideLine {
+  width: 64px;
+  height: 1px;
+  background: linear-gradient(90deg, fade(@text, 45%), transparent);
+}
+
+.introBox {
+  padding: 36px;
+  background: linear-gradient(145deg, fade(@surface, 86%), fade(@bg, 70%));
+  border: 1px solid fade(@text, 10%);
+  border-left: 3px solid fade(@gold, 65%);
+}
+
+.introHeading {
+  margin: 0 0 20px;
+  font-size: clamp(24px, 2.8vw, 34px);
+}
+
+.introText {
+  margin: 0 0 12px;
+  color: @muted;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.gridTitle {
+  margin: 0 0 28px;
+  font-size: clamp(26px, 3vw, 38px);
+}
+
+.characters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: linear-gradient(145deg, fade(@surface, 90%), fade(@surface2, 66%));
+  border: 1px solid fade(@text, 10%);
+  min-height: 245px;
+  padding: 20px;
+  transition: transform 300ms ease, border-color 300ms ease, box-shadow 300ms ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: fade(@gold, 45%);
+  box-shadow: 0 12px 28px fade(#000, 32%);
+}
+
+.cardTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.cardName {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 550;
+}
+
+.cardHint {
+  font-size: 12px;
+  color: fade(@text, 48%);
+}
+
+.tagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.tag {
+  font-size: 12px;
+  color: fade(@text, 75%);
+  border: 1px solid fade(@text, 22%);
+  padding: 2px 10px;
+}
+
+.cardText {
+  font-size: 14px;
+  color: @muted;
+  line-height: 1.8;
+  margin: 0 0 10px;
+}
+
+.cardLine {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.8;
+  color: fade(@text, 88%);
+}
+
+.themes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.theme {
+  padding: 22px;
+  min-height: 220px;
+  background:
+    linear-gradient(130deg, fade(@accent, 20%), transparent 38%),
+    linear-gradient(160deg, fade(@surface2, 82%), fade(@surface, 65%));
+  border: 1px solid fade(@text, 11%);
+}
+
+.themeTitle {
+  font-size: 26px;
+  margin: 0 0 14px;
+  font-weight: 520;
+}
+
+.themeLine {
+  margin: 0 0 10px;
+  color: @muted;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.themeHint {
+  margin-top: 12px;
+  color: fade(@gold, 80%);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.scenes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.scene {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 120px 1fr auto;
+  align-items: center;
+  padding: 18px;
+  border: 1px solid fade(@text, 8%);
+  background: fade(@surface, 72%);
+}
+
+.sceneTitle {
+  font-size: 28px;
+  color: fade(@text, 92%);
+}
+
+.sceneDesc {
+  color: @muted;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.sceneCue {
+  color: fade(@text, 60%);
+  font-size: 12px;
+  text-align: right;
+}
+
+.quotes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.quote {
+  background: linear-gradient(140deg, fade(@surface2, 74%), fade(@surface, 82%));
+  border: 1px solid fade(@text, 12%);
+  padding: 18px;
+}
+
+.quoteText {
+  margin: 0 0 14px;
+  font-size: 14px;
+  line-height: 1.9;
+  color: fade(@text, 90%);
+}
+
+.quoteAuthor {
+  color: fade(@gold, 90%);
+  font-size: 12px;
+}
+
+.responseMock {
+  margin-top: 22px;
+  border: 1px solid fade(@text, 14%);
+  background: fade(@bg, 38%);
+  padding: 14px;
+}
+
+.responseMock label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: fade(@text, 62%);
+}
+
+.responseMock textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 72px;
+  border: 1px solid fade(@text, 12%);
+  background: fade(@surface2, 24%);
+  color: fade(@text, 90%);
+  padding: 10px;
+}
+
+.responseMock small {
+  margin-top: 8px;
+  display: block;
+  color: fade(@text, 46%);
+}
+
+.outro {
+  min-height: 38vh;
+  display: flex;
+  align-items: center;
+}
+
+.outroInner {
+  max-width: 800px;
+}
+
+.outroLine {
+  margin: 0 0 16px;
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.3;
+}
+
+.outroText {
+  margin: 0;
+  color: @muted;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .page {
+    margin: -16px -12px -28px;
+  }
+
+  .section {
+    padding: 64px 18px;
+  }
+
+  .introBox {
+    padding: 24px;
+  }
+
+  .scene {
+    grid-template-columns: 1fr;
+  }
+
+  .sceneCue {
+    text-align: left;
+  }
+}
