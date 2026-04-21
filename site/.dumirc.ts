@@ -43,6 +43,13 @@ export default defineConfig({
         },
       },
       {
+        slug: 'docs/manual/silent-glory',
+        title: {
+          zh: '专题展',
+          en: 'Exhibition',
+        },
+      },
+      {
         slug: 'docs/options/plots/overview',
         title: {
           zh: '选项',
