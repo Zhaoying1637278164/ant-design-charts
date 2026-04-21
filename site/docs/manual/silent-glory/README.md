@@ -4,11 +4,42 @@
 
 ## 本地预览
 
+先确认你在**项目根目录**，并且本机已安装 Node.js（建议 `>=18`）。
+
+### 方式 A（推荐）：使用 pnpm
+
+如果报错 `zsh: command not found: pnpm`，先安装 pnpm：
+
+```bash
+corepack enable
+corepack prepare pnpm@latest --activate
+```
+
+如果你的 Node 版本较旧，也可以：
+
+```bash
+npm install -g pnpm
+```
+
+然后再运行：
+
 ```bash
 pnpm --dir site start
 ```
 
 启动后访问：
+
+- `http://localhost:8000/manual/silent-glory`
+
+### 方式 B：不装 pnpm，直接用 npm
+
+```bash
+cd site
+npm install
+npm run start
+```
+
+再访问：
 
 - `http://localhost:8000/manual/silent-glory`
 
